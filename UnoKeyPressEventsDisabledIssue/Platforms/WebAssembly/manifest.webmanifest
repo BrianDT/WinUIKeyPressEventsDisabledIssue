@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "UnoKeyPressEventsDisabledIssue",
+  "display": "standalone",
+  "name": "UnoKeyPressEventsDisabledIssue",
+  "short_name": "UnoKeyPressEventsDisabledIssue",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}

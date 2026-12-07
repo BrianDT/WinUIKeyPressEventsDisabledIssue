@@ -1,0 +1,33 @@
+<Solution>
+  <Folder Name="/Framework/">
+    <Project Path="Framework.ViewModelUtilities/Framework.ViewModelUtilities.csproj" />
+    <Project Path="FrameworkInterfaces/FrameworkInterfaces.csproj" Id="8836281a-331c-49b6-b7d2-9a93f78ac04f" />
+    <Project Path="MSExtFacade/MSExtFacade.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path=".globalconfig" />
+    <File Path=".vsconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Build.targets" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="LICENSE.txt" />
+    <File Path="ReadMe.md" />
+    <File Path="VSSL.ruleset" />
+  </Folder>
+  <Folder Name="/ViewModels/">
+    <Project Path="ViewModelInterfaces/ViewModelInterfaces.csproj" Id="51077517-3447-40a9-a636-f381ed9d1996" />
+    <Project Path="ViewModels/ViewModels.csproj" Id="53bdbc4b-22fc-45b2-9803-754a0f4616bb" />
+  </Folder>
+  <Folder Name="/Views/">
+    <Project Path="ViewInterfaces/ViewInterfaces.csproj" Id="f2c134a7-377c-4638-9780-7c861f637c3a" />
+    <Project Path="Views.Uno/Controls.Uno/Controls.csproj" />
+    <Project Path="Views.Uno/Pages.Uno/Pages.csproj" />
+  </Folder>
+  <Project Path="UnoKeyPressEventsDisabledIssue/UnoKeyPressEventsDisabledIssue.csproj">
+    <Deploy />
+  </Project>
+</Solution>

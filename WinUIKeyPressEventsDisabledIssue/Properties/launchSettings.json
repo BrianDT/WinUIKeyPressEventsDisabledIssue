@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WinUIKeyPressEventsDisabledIssue (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "WinUIKeyPressEventsDisabledIssue (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

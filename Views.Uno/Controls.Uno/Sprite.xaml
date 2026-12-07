@@ -1,0 +1,24 @@
+﻿<UserControl
+    x:Class="Vssl.UnoKeyPressEventsDisabledIssue.Controls.Sprite"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Vssl.UnoKeyPressEventsDisabledIssue.Controls"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    d:DesignHeight="300"
+    d:DesignWidth="400">
+
+    <Canvas>
+        <Ellipse Canvas.Left="12" Canvas.Top="12" Width="64" Height="64" StrokeThickness="1" 
+                 Stroke="{ThemeResource ApplicationForegroundThemeBrush}" />
+        <Line X1="0" X2="88" Y1="44" Y2="44"
+              StrokeThickness="1" 
+              Stroke="{ThemeResource ApplicationForegroundThemeBrush}" />
+        <Line X1="44" X2="44" Y1="0" Y2="88" StrokeThickness="1" 
+              Stroke="{ThemeResource ApplicationForegroundThemeBrush}" />
+        <Canvas.RenderTransform>
+            <TranslateTransform X="-44" Y="-44" />
+        </Canvas.RenderTransform>
+    </Canvas>
+</UserControl>

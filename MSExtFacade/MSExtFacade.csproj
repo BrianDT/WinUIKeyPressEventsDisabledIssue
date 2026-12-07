@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	  <TargetFrameworks>net10.0</TargetFrameworks>
+    <RootNamespace>Vssl.Samples.Framework.MSExtFacade</RootNamespace>
+    <AssemblyName>Vssl.Samples.Framework.MSExtFacade</AssemblyName>
+    <CodeAnalysisRuleSet>..\Vssl.ruleset</CodeAnalysisRuleSet>
+	  <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" VersionOverride="10.0.15"/>
+	  <PackageReference Include="StyleCop.Analyzers" >
+		  <PrivateAssets>all</PrivateAssets>
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+	  </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FrameworkInterfaces\FrameworkInterfaces.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,40 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Framework/">
+    <Project Path="Framework.ViewModelUtilities/Framework.ViewModelUtilities.csproj" />
+    <Project Path="FrameworkInterfaces/FrameworkInterfaces.csproj" />
+    <Project Path="MSExtFacade/MSExtFacade.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path=".globalconfig" />
+    <File Path=".vsconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Build.targets" />
+    <File Path="Directory.Packages.props" />
+    <File Path="LICENSE.txt" />
+    <File Path="ReadMe.md" />
+    <File Path="VSSL.ruleset" />
+  </Folder>
+  <Folder Name="/ViewModels/">
+    <Project Path="ViewModelInterfaces/ViewModelInterfaces.csproj" />
+    <Project Path="ViewModels/ViewModels.csproj" />
+  </Folder>
+  <Folder Name="/Views/">
+    <Project Path="ViewInterfaces/ViewInterfaces.csproj" />
+    <Project Path="Views.WinUI/Controls.WinUI/Controls.WinUI.csproj" />
+    <Project Path="Views.WinUI/Pages.WinUI/Pages.WinUI.csproj" Id="1102524a-73e7-4ca2-817e-51f4c4498248" />
+  </Folder>
+  <Project Path="WinUIKeyPressEventsDisabledIssue/WinUIKeyPressEventsDisabledIssue.csproj">
+    <Platform Solution="*|ARM64" Project="ARM64" />
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="*|x86" Project="x86" />
+    <Deploy />
+  </Project>
+</Solution>

@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <RootNamespace>Pages.WinUI</RootNamespace>
+    <UseWinUI>true</UseWinUI>
+    <WinUISDKReferences>false</WinUISDKReferences>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Views.Uno\Pages.Uno\MainPage.xaml.cs" Link="MainPage.xaml.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" VersionOverride="*" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" VersionOverride="*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="..\..\Views.Uno\Pages.Uno\MainPage.xaml" Link="MainPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Framework.ViewModelUtilities\Framework.ViewModelUtilities.csproj" />
+    <ProjectReference Include="..\..\FrameworkInterfaces\FrameworkInterfaces.csproj" />
+    <ProjectReference Include="..\..\ViewInterfaces\ViewInterfaces.csproj" />
+    <ProjectReference Include="..\..\ViewModelInterfaces\ViewModelInterfaces.csproj" />
+    <ProjectReference Include="..\Controls.WinUI\Controls.WinUI.csproj" />
+  </ItemGroup>
+</Project>
