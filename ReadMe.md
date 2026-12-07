@@ -1,7 +1,7 @@
 # WinUIKeyPressEventsDisabledIssue
 
 The sample at
-https://github.com/BrianDT/UnoKeyPressEventsDisabledIssue.git
+https://github.com/BrianDT/WinUIKeyPressEventsDisabledIssue.git
 contains both Uno and WinUI solutions, both of which exhibit the issue.
 
 Reproduces an issue where the key press handlers are disabled if the mouse is clicked.
